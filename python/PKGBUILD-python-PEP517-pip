@@ -35,5 +35,7 @@ package() {
     --no-index \
     --find-links="file://$startdir/dist" \
     $pkgname
+
+  find "$pkgdir" -type d -name '__pycache__' -exec rm -rf {} +
 }
 

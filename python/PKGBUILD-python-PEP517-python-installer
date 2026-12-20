@@ -24,5 +24,7 @@ package() {
   cd "$pkgname-$pkgver"
 
   python -m installer --destdir="$pkgdir" dist/*.whl
+
+  find "$pkgdir" -type d -name '__pycache__' -exec rm -rf {} +
 }
 
